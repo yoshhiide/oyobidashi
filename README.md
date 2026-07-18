@@ -18,11 +18,19 @@ Oyobidashi is a macOS utility for saving window layouts across virtual desktops 
 
 Gathering another app's window from a different Desktop on the same physical display requires a second connected display as a relay. If no relay is available, Oyobidashi leaves the target window unchanged and reports why.
 
+## Download and Install
+
+1. Download `Oyobidashi_Installer.dmg` from the [latest release](https://github.com/yoshhiide/oyobidashi/releases/latest).
+2. Open the disk image and drag `Oyobidashi.app` to the `Applications` folder.
+3. Launch Oyobidashi and grant it Accessibility permission in System Settings > Privacy & Security > Accessibility.
+
 ## Usage
 
 1. Launch `Oyobidashi.app` and grant it Accessibility permission in System Settings > Privacy & Security > Accessibility.
 2. Use **SAVE CURRENT SPACE** or **SAVE ALL SPACES** to save a layout.
 3. Choose **RESTORE** on a history item to gather its saved windows onto the display and Desktop where Oyobidashi is running.
+
+![Oyobidashi window showing saved Space layouts](assets/oyobidashi-window.png)
 
 ## Build from Source
 
