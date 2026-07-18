@@ -32,3 +32,7 @@ swift build -c release --package-path Oyobidashi
 ```
 
 `Oyobidashi.app` と `Oyobidashi_Installer.dmg` を作成するには、ログインキーチェーンに有効な `Developer ID Application` 証明書が必要です。アプリは private macOS Space API を使用するため、Mac App Store ではなく直接配布を想定しています。
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
