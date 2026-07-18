@@ -30,6 +30,7 @@ playground.xcworkspace
 # .swiftpm
 
 .build/
+Oyobidashi/.build/
 
 # CocoaPods
 #
@@ -60,3 +61,10 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# macOS Finder metadata and Oyobidashi packaging output
+.DS_Store
+Oyobidashi.app/
+Oyobidashi_Installer.dmg
+Oyobidashi.iconset/
+dmg_staging/
